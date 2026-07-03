@@ -30,15 +30,11 @@ Gesamtscore verrechnet. So lassen sich z. B. *Neubau*, *Minimalsanierung* und
 Die App besteht aus drei Bereichen:
 
 | Bereich | Zweck |
-|---------|-------|:---:|
+|---------|-------|
 | 📝 **Bewertung** | Multi-Step-Befragung für Nutzer:innen (1–5-Likert je Handlungsfeld × Szenario) | 
 | 📊 **Ergebnisse** | Visueller Vergleich (eigenes Ergebnis vs. Gruppe vs. alle) + PDF-Export | 
 | ⚙️ **Backend** | Passwortgeschützte Verwaltung + Auswertung mit konkreten Score-Zahlen |
 
-> **Design-Prinzip:** Die konkreten Score-**Zahlen** erscheinen bewusst nur im
-> geschützten Backend. Die öffentliche Ergebnis-Seite zeigt ausschließlich
-> visuelle Balkenvergleiche ohne Achsenbeschriftung, damit einzelne Werte nicht
-> überinterpretiert werden.
 
 ---
 
