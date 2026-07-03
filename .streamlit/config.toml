@@ -1,0 +1,9 @@
+[theme]
+# Erzwingt Light Mode, unabhängig von der Browser-/System-Einstellung.
+base = "light"
+# Markenfarben aus dem PDCA4Future-Logo.
+primaryColor = "#2E9E7A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EAF6F0"
+textColor = "#1C2B27"
+font = "sans serif"
